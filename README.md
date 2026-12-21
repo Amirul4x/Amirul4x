@@ -1,48 +1,53 @@
-<h1 align="center">Hi, I'm Amirul Islam </h1>
+
+<h1 align="center">Hi, I'm Amir </h1>
 
 <h3 align="center">
-Computer Science & Technology
+Computer Science & Technology | AI & Machine Learning Enthusiast
 </h3>
 
+
 <p align="center">
-Interested in Artificial Intelligence, Machine Learning, and
-building intelligent systems through research and practical projects.
+  Interested in Artificial Intelligence, Machine Learning, Deep Learning, Network System and Computer Vision.
 </p>
 
-<p>
+<p align="center">
   <a href="https://github.com/Amirul4x">
-    <img src="https://img.shields.io/badge/GitHub-Amirul4x-181717?style=flat-square&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Amirul4x-181717?style=flat-square&logo=github" />
   </a>
-  <img src="https://img.shields.io/badge/Primary%20Focus-AI%20%26%20Machine%20Learning-315A8A?style=flat-square" alt="Primary focus"/>
-  <img src="https://img.shields.io/badge/Location-Nanjing%2C%20China-64748B?style=flat-square" alt="Location"/>
+  <img src="https://img.shields.io/badge/Primary%20Focus-AI%20%26%20Machine%20Learning-315A8A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-Nanjing%2C%20China-64748B?style=flat-square" />
 </p>
 
 </div>
 
 ---
 
+
 ## About Me
 
 I am an undergraduate **Computer Science and Technology** student at **Nanjing University of Posts and Telecommunications (NJUPT), China**, with a strong and long-term focus on **Artificial Intelligence and Machine Learning**.
 
-My academic and professional goal is to deepen my knowledge and experience in AI, machine learning, and the development of intelligent systems. I am particularly interested in deep learning and computer vision, including transformer-based approaches to object detection.
+My academic interests center on exploring AI/ML concepts, understanding advanced learning techniques, and developing intelligent solutions. I am particularly interested in deep learning, computer vision, and transformer-based approaches to object detection.
 
-Alongside my AI/ML interests, I have practical experience building software projects, including mobile applications and full-stack systems. These engineering skills support my ability to develop, integrate, and experiment with real-world applications; however, my primary direction remains AI and Machine Learning.
+In addition to AI and ML, I have a keen interest in **Network Systems and Engineering**, particularly in understanding network technologies, architectures, and communication systems.
 
-- **Primary field:** Artificial Intelligence and Machine Learning
-- **Research interests:** Deep Learning, Computer Vision, Object Detection, Transformer-Based Models, and Intelligent Systems
-- **Current academic work:** Implementation of a Transformer-Based Object Detection Method
-- **Supporting experience:** Software engineering, backend development, and mobile application development
+Alongside my academic interests, I have practical experience building software projects, including mobile applications and full-stack systems. These engineering skills support my ability to develop, integrate, and experiment with real-world applications, while my primary academic and professional direction remains AI and Machine Learning.
+
+- **Primary Field:** Artificial Intelligence and Machine Learning
+- **Research Interests:** Deep Learning, Computer Vision and Network Systems and Engineering
+- **Current Research:** Implementation of a Transformer-Based Object Detection Method (DETR and Deformable DETR)
+- **Technical Experience:** Software Engineering, Full-Stack Development, Backend Development, and Mobile Application Development
+
 
 ## Research Interests
 
-| Research Area | Topics of Interest |
-| --- | --- |
-| Artificial Intelligence | Intelligent systems and applied AI |
+| **Research Area** | **Topics of Interest** |
+|---|---|
+| Artificial Intelligence | Applied AI and intelligent systems |
 | Machine Learning | Learning algorithms and model development |
 | Deep Learning | Neural networks and deep learning methods |
 | Computer Vision | Visual recognition and object detection |
-| Transformer-Based Models | DETR and Deformable DETR |
+| Network Systems and Engineering | Network architecture, communication systems, and network management |
 
 ## Current Research
 
