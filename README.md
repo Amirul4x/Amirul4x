@@ -18,7 +18,7 @@ Interested in building intelligent systems and practical software solutions thro
 - 🔬 Interested in **Artificial Intelligence, Machine Learning, Computer Vision, and Intelligent Systems**.
 - 🧠 Currently working on a thesis focused on **Transformer-Based Object Detection**.
 - 💻 Building software projects that combine practical engineering with problem-solving.
-- 🌱 Continuously learning and exploring new technologies in AI and software development.
+- 🌱 Continuously learning and exploring new technologies in AI and Machine Learning.
 
 ## 🎯 Research Interests
 
