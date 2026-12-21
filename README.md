@@ -1,15 +1,16 @@
 <div align="center">
 
 # Amir
-### Computer Science & Technology · AI Research · Software Engineering
 
-**Exploring intelligent systems. Building useful software. Learning through research and engineering.**
+### Computer Science & Technology Student | AI & Machine Learning
+
+**Focused on Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.**
 
 <p>
   <a href="https://github.com/Amirul4x">
     <img src="https://img.shields.io/badge/GitHub-Amirul4x-181717?style=flat-square&logo=github" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Software%20Engineering-315A8A?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Primary%20Focus-AI%20%26%20Machine%20Learning-315A8A?style=flat-square" alt="Primary focus"/>
   <img src="https://img.shields.io/badge/Location-Nanjing%2C%20China-64748B?style=flat-square" alt="Location"/>
 </p>
 
@@ -17,86 +18,103 @@
 
 ---
 
-## About
+## About Me
 
-I am an undergraduate **Computer Science and Technology** student at **Nanjing University of Posts and Telecommunications (NJUPT), China**. My interests lie at the intersection of artificial intelligence, computer vision, and software engineering.
+I am an undergraduate **Computer Science and Technology** student at **Nanjing University of Posts and Telecommunications (NJUPT), China**, with a strong and long-term focus on **Artificial Intelligence and Machine Learning**.
 
-I enjoy exploring how intelligent methods can solve practical problems, while also designing and developing applications from the ground up. My current academic work focuses on **transformer-based object detection**, and I continue to build projects that strengthen my experience in application and backend development.
+My academic and professional goal is to deepen my knowledge and experience in AI, machine learning, and the development of intelligent systems. I am particularly interested in deep learning and computer vision, including transformer-based approaches to object detection.
 
-- **Academic focus:** Computer Science and Technology
-- **Research interests:** Artificial Intelligence, Machine Learning, Computer Vision, and Intelligent Systems
-- **Current research:** Transformer-Based Object Detection
-- **Development interests:** Full-stack and mobile application engineering
+Alongside my AI/ML interests, I have practical experience building software projects, including mobile applications and full-stack systems. These engineering skills support my ability to develop, integrate, and experiment with real-world applications; however, my primary direction remains AI and Machine Learning.
+
+- **Primary field:** Artificial Intelligence and Machine Learning
+- **Research interests:** Deep Learning, Computer Vision, Object Detection, Transformer-Based Models, and Intelligent Systems
+- **Current academic work:** Implementation of a Transformer-Based Object Detection Method
+- **Supporting experience:** Software engineering, backend development, and mobile application development
 
 ## Research Interests
 
-| Area | Topics |
+| Research Area | Topics of Interest |
 | --- | --- |
 | Artificial Intelligence | Intelligent systems and applied AI |
-| Machine Learning | Deep learning and model experimentation |
+| Machine Learning | Learning algorithms and model development |
+| Deep Learning | Neural networks and deep learning methods |
 | Computer Vision | Visual recognition and object detection |
-| Transformer Models | DETR and Deformable DETR |
+| Transformer-Based Models | DETR and Deformable DETR |
+
+## Current Research
+
+### Implementation of a Transformer-Based Object Detection Method
+
+An ongoing undergraduate thesis project focused on studying and implementing transformer-based approaches to object detection.
+
+**Areas of exploration**
+- Transformer-based object detection
+- DETR and Deformable DETR
+- Deep learning model implementation
+- Computer vision experimentation and evaluation
+
+`Python` `PyTorch` `Deep Learning` `Computer Vision`
 
 ## Selected Projects
 
 ### E-GuardBD
-**Vehicle tracking and fleet-monitoring application**
+**GPS vehicle tracking and fleet-monitoring application**
 
-A GPS tracking application project focused on vehicle monitoring and real-time location workflows.
+A software project focused on vehicle tracking and monitoring workflows. This project reflects my practical experience in mobile application and backend development.
 
 `React Native` `Expo` `NestJS` `Prisma` `PostgreSQL` `Socket.IO`
 
-[Frontend repository](https://github.com/Amirul4x/E-GuardBD-Forntend) · [More repositories](https://github.com/Amirul4x?tab=repositories)
+[Frontend repository](https://github.com/Amirul4x/E-GuardBD-Forntend) · [Other repositories](https://github.com/Amirul4x?tab=repositories)
 
 ### SinoArch Atlas
 **Digital project about Chinese architecture**
 
 A project exploring the organization and presentation of information related to Chinese architecture.
 
-[View repositories](https://github.com/Amirul4x?tab=repositories)
+[Explore repositories](https://github.com/Amirul4x?tab=repositories)
 
 ### Mandarin Master
 **Mandarin Chinese learning project**
 
 A project focused on supporting Mandarin Chinese learning through a digital application experience.
 
-[View repositories](https://github.com/Amirul4x?tab=repositories)
+[Explore repositories](https://github.com/Amirul4x?tab=repositories)
 
-### Transformer-Based Object Detection
-**Academic research project · In progress**
+## Technical Skills
 
-An ongoing thesis project exploring transformer-based object detection approaches, including DETR and Deformable DETR.
+My main learning and career direction is AI and Machine Learning. The following software development technologies represent additional practical engineering experience.
 
-`Python` `PyTorch` `Deep Learning` `Computer Vision`
-
-[View repositories](https://github.com/Amirul4x?tab=repositories)
-
-## Technical Toolkit
-
-**Languages**
+**AI & Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,java,js,ts,sql" alt="Python, C, Java, JavaScript, TypeScript, SQL"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch" alt="Python and PyTorch"/>
 </p>
 
-**Development**
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,java,js,ts" alt="C, Java, JavaScript, TypeScript"/>
+</p>
+
+**Software & Application Development**
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,expo,nodejs" alt="React, Next.js, NestJS, Expo, Node.js"/>
 </p>
 
-**AI, Data & Tools**
+**Data & Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,postgres,prisma,git,github,vscode" alt="PyTorch, PostgreSQL, Prisma, Git, GitHub, VS Code"/>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,git,github,vscode" alt="PostgreSQL, Prisma, Git, GitHub, VS Code"/>
 </p>
 
 ## Currently Exploring
 
+- Deep learning methods and their applications
 - Transformer architectures for object detection
-- Deep learning workflows and computer vision experiments
-- Model implementation and evaluation with PyTorch
-- Scalable backend services and maintainable application architecture
+- DETR and Deformable DETR
+- Computer vision model implementation and evaluation
+- Research-oriented experimentation with PyTorch
 
 ## GitHub Activity
 
@@ -111,16 +129,12 @@ An ongoing thesis project exploring transformer-based object detection approache
 
 ## Connect
 
-<p>
-  <a href="https://github.com/Amirul4x">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:YOUR_PUBLIC_EMAIL">Email</a>
-  &nbsp;·&nbsp;
-  <a href="YOUR_PORTFOLIO_URL">Portfolio (coming soon)</a>
-</p>
+- **GitHub:** [@Amirul4x](https://github.com/Amirul4x)
+- **Email:** [Add your public contact email](mailto:YOUR_PUBLIC_EMAIL)
+- **Portfolio:** Add your portfolio URL when available.
 
 ---
 
 <div align="center">
-  <sub>Thanks for visiting. Feel free to explore my repositories and follow my work.</sub>
+  <sub>Interested in AI research, learning, and building intelligent solutions. Thanks for visiting my profile.</sub>
 </div>
