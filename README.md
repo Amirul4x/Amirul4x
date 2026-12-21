@@ -1,110 +1,81 @@
 <div align="center">
-
-# Hi, I'm Amir 👋
-
-### Computer Science & Technology Student | AI & Machine Learning Enthusiast | Full-Stack Developer
-
-Interested in building intelligent systems and practical software solutions through research, engineering, and continuous learning.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Amirul4x-181717?style=for-the-badge&logo=github)](https://github.com/Amirul4x)
-
+Amir
+Computer Science & Technology · AI Research · Software Engineering
+Exploring intelligent systems. Building useful software. Learning through research and engineering.
+<p>
+  <a href="https://github.com/Amirul4x">
+    <img src="https://img.shields.io/badge/GitHub-Amirul4x-181717?style=flat-square&logo=github" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Software%20Engineering-315A8A?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Location-Nanjing%2C%20China-64748B?style=flat-square" alt="Location"/>
+</p>
 </div>
-
 ---
-
-## 👨‍💻 About Me
-
-🎓 Undergraduate student in **Computer Science and Technology** at Nanjing University of Posts and Telecommunications (NJUPT), China.
-Interested in **Artificial Intelligence, Machine Learning, Computer Vision, and Intelligent Systems**.
-Currently working on a thesis focused on **Transformer-Based Object Detection**.
-Building software projects that combine practical engineering with problem-solving.
-Continuously learning and exploring new technologies in AI and Machine Learning.
-
-## 🎯 Research Interests
-
-- Artificial Intelligence
-- Machine Learning and Deep Learning
-- Computer Vision
-- Intelligent Systems
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**AI & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C6BC0?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-673AB7?style=flat-square)
-
-**Web & App Development**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-## 🚀 Featured Projects
-
-### 1. E-GuardBD
-A vehicle tracking application developed for GPS tracking and fleet monitoring workflows.
-
-- **Focus:** Mobile app development, backend engineering, real-time tracking.
-- **Technologies:** React Native, Expo, NestJS, Prisma, PostgreSQL, Socket.IO.
-- **Repository:** [E-GuardBD](https://github.com/Amirul4x/E-GuardBD-Forntend)
-
-### 2. SinoArch Atlas
-A project exploring the presentation and organization of information about Chinese architecture.
-
-- **Focus:** Web development and information presentation.
-- **Repository:** [Explore my repositories](https://github.com/Amirul4x?tab=repositories)
-
-### 3. Mandarin Master
-A project focused on supporting Mandarin Chinese learning.
-
-- **Focus:** Learning experience and application development.
-- **Repository:** [Explore my repositories](https://github.com/Amirul4x?tab=repositories)
-
-### 4. Transformer-Based Object Detection
-An ongoing academic thesis project exploring transformer-based approaches to object detection, including DETR and Deformable DETR.
-
-- **Focus:** Deep Learning, Computer Vision, Object Detection.
-- **Repository:** [Explore my repositories](https://github.com/Amirul4x?tab=repositories)
-
-> Project descriptions and technology details can be updated as each repository becomes public and its README is finalized.
-
-## 📚 Currently Learning
-
-- Transformer architectures for object detection
-- Deep learning and computer vision techniques
-- Model implementation and experimentation with PyTorch
-- Building reliable, maintainable full-stack applications
-
-## 📫 Connect With Me
-
-- **GitHub:** [@Amirul4x](https://github.com/Amirul4x)
-- **Email:** Add your preferred public contact email here.
-- **Portfolio:** Coming soon.
-
----
-
+About
+I am an undergraduate Computer Science and Technology student at Nanjing University of Posts and Telecommunications (NJUPT), China. My interests lie at the intersection of artificial intelligence, computer vision, and software engineering.
+I enjoy exploring how intelligent methods can solve practical problems, while also designing and developing applications from the ground up. My current academic work focuses on transformer-based object detection, and I continue to build projects that strengthen my experience in application and backend development.
+Academic focus: Computer Science and Technology
+Research interests: Artificial Intelligence, Machine Learning, Computer Vision, and Intelligent Systems
+Current research: Transformer-Based Object Detection
+Development interests: Full-stack and mobile application engineering
+Research Interests
+Area	Topics
+Artificial Intelligence	Intelligent systems and applied AI
+Machine Learning	Deep learning and model experimentation
+Computer Vision	Visual recognition and object detection
+Transformer Models	DETR and Deformable DETR
+Selected Projects
+E-GuardBD
+Vehicle tracking and fleet-monitoring application
+A GPS tracking application project focused on vehicle monitoring and real-time location workflows.
+`React Native` `Expo` `NestJS` `Prisma` `PostgreSQL` `Socket.IO`
+Frontend repository · More repositories
+SinoArch Atlas
+Digital project about Chinese architecture
+A project exploring the organization and presentation of information related to Chinese architecture.
+View repositories
+Mandarin Master
+Mandarin Chinese learning project
+A project focused on supporting Mandarin Chinese learning through a digital application experience.
+View repositories
+Transformer-Based Object Detection
+Academic research project · In progress
+An ongoing thesis project exploring transformer-based object detection approaches, including DETR and Deformable DETR.
+`Python` `PyTorch` `Deep Learning` `Computer Vision`
+View repositories
+Technical Toolkit
+Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,java,js,ts,sql" alt="Python, C, Java, JavaScript, TypeScript, SQL"/>
+</p>
+Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,expo,nodejs" alt="React, Next.js, NestJS, Expo, Node.js"/>
+</p>
+AI, Data & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,postgres,prisma,git,github,vscode" alt="PyTorch, PostgreSQL, Prisma, Git, GitHub, VS Code"/>
+</p>
+Currently Exploring
+Transformer architectures for object detection
+Deep learning workflows and computer vision experiments
+Model implementation and evaluation with PyTorch
+Scalable backend services and maintainable application architecture
+GitHub Activity
 <div align="center">
-
-*Thanks for visiting my profile! Feel free to explore my repositories and connect.*
-
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Amirul4x&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirul4x&layout=compact&hide_border=true" alt="Most used languages"/>
+<img src="https://streak-stats.demolab.com?user=Amirul4x&hide_border=true" alt="GitHub contribution streak"/>
+</div>
+Connect
+<p>
+  <a href="https://github.com/Amirul4x">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:YOUR_PUBLIC_EMAIL">Email</a>
+  &nbsp;·&nbsp;
+  <a href="YOUR_PORTFOLIO_URL">Portfolio (coming soon)</a>
+</p>
+---
+<div align="center">
+  <sub>Thanks for visiting. Feel free to explore my repositories and follow my work.</sub>
 </div>
