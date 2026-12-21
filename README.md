@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Amirul Islam 👋</h1>
+<h1 align="center">Hi, I'm Amirul Islam </h1>
 
 <h3 align="center">
-Computer Science & Technology Student
+Computer Science & Technology
 </h3>
 
 <p align="center">
