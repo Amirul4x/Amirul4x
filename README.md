@@ -1,10 +1,13 @@
-<div align="center">
+<h1 align="center">Hi, I'm Amirul Islam 👋</h1>
 
-# Amir
+<h3 align="center">
+Computer Science & Technology Student
+</h3>
 
-### Computer Science & Technology Student | AI & Machine Learning
-
-**Focused on Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.**
+<p align="center">
+Interested in Artificial Intelligence, Machine Learning, and
+building intelligent systems through research and practical projects.
+</p>
 
 <p>
   <a href="https://github.com/Amirul4x">
