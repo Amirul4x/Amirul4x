@@ -14,11 +14,11 @@ Interested in building intelligent systems and practical software solutions thro
 
 ## 👨‍💻 About Me
 
-- 🎓 Undergraduate student in **Computer Science and Technology** at Nanjing University of Posts and Telecommunications (NJUPT), China.
-- 🔬 Interested in **Artificial Intelligence, Machine Learning, Computer Vision, and Intelligent Systems**.
-- 🧠 Currently working on a thesis focused on **Transformer-Based Object Detection**.
-- 💻 Building software projects that combine practical engineering with problem-solving.
-- 🌱 Continuously learning and exploring new technologies in AI and Machine Learning.
+🎓 Undergraduate student in **Computer Science and Technology** at Nanjing University of Posts and Telecommunications (NJUPT), China.
+🔬 Interested in **Artificial Intelligence, Machine Learning, Computer Vision, and Intelligent Systems**.
+🧠 Currently working on a thesis focused on **Transformer-Based Object Detection**.
+💻 Building software projects that combine practical engineering with problem-solving.
+🌱 Continuously learning and exploring new technologies in AI and Machine Learning.
 
 ## 🎯 Research Interests
 
