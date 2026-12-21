@@ -25,8 +25,6 @@ Continuously learning and exploring new technologies in AI and Machine Learning.
 - Artificial Intelligence
 - Machine Learning and Deep Learning
 - Computer Vision
-- Object Detection
-- Transformer-Based Models
 - Intelligent Systems
 
 ## 🛠️ Technical Skills
